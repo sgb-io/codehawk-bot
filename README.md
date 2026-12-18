@@ -1,28 +1,8 @@
-# codehawk-bot
+# codehawk-bot (deprecated)
 
-> A GitHub App built with [Probot](https://github.com/probot/probot) that runs Codehawk static analysis against your project.
+This was a GitHub App, built with [Probot](https://github.com/probot/probot), that ran [Codehawk](https://github.com/sgb-io/codehawk-cli) static analysis on pull requests and commented with the results.
 
-![Example Comment on PR](example-comment.jpg)
-
-## Setup
-
-```sh
-# Install dependencies
-npm install
-
-# Run with hot reload
-npm run build:watch
-
-# Compile and run
-npm run build
-npm run start
-```
-
-## Contributing
-
-If you have suggestions for how codehawk-bot could be improved, or want to report a bug, open an issue! We'd love all and any contributions.
-
-For more, check out the [Contributing Guide](CONTRIBUTING.md).
+**The GitHub App has been deleted and this project is deprecated in favour of [FTA (Fast TypeScript Analyzer)](https://github.com/sgb-io/fta).** See [ftaproject.dev](https://ftaproject.dev) to get started.
 
 ## License
 
